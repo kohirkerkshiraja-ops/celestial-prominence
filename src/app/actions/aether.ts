@@ -15,7 +15,7 @@ async function getApiKey() {
     const [version] = await client.accessSecretVersion({ name });
     API_KEY = version.payload?.data?.toString() || "";
     return API_KEY;
-  } catch (_err) {
+  } catch {
     console.warn("Failed to fetch from Secret Manager, relying on direct local env...");
     return process.env.GEMINI_API_KEY || "";
   }
