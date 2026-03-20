@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Project AETHER ⚡️
 
-## Getting Started
+**A Universal Bridge Between Human Intent and Complex Systems**
 
-First, run the development server:
+> **Problem Statement Alignment:** Built to solve for immense societal benefit, AETHER is a Gemini-powered endpoint that takes chaotic, unstructured, real-world inputs—whether it is frantic voice notes, photos of traffic disasters, scattered weather/news reports, or a messy stack of medical history—and instantly converts them into **structured, verified, and life-saving actions.**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🌍 Overview
+In high-stress scenarios (medical emergencies, structural fires, or dynamic disasters), the gap between recognizing danger and executing a complex response can be fatal. AETHER serves as a "Universal Triage Node". Rather than chatting with the user, AETHER processes multi-modal chaos (Image + Audio + Text) and uses Gemini Function Calling to generate a "Digital Handover Packet".
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Key Features
+- **The Active Handover Engine**: Converts panic into highly specific UI modules (`MEDICAL`, `FIRE`, `STRUCTURAL`, `LEGAL`) equipped with one-tap execution links (`tel:911`, geo-coordinates).
+- **Multi-Modal Fusion**: Upload a photo of a crashing car alongside an audio clip of sirens; AETHER contextualizes both simultaneously in one pipeline.
+- **The Flash-Pro Verification Loop**: Uses `gemini-2.5-flash` for sub-second rapid response, while asynchronously triggering `gemini-2.5-pro` in the background to double-check accuracy. If the Pro model detects a hallucination, the UI dynamically alerts the user.
+- **Absolute Privacy (Zero-Persistence)**: Replaces traditional authentications with a one-click "Emergency Consent". No PII (names, SSNs) is ever logged to a database.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
+- **Framework:** Next.js 14 (App Router)
+- **AI Engine:** Google AI SDK (`@google/generative-ai`)
+- **Styling:** Tailwind CSS (Classic Minimalist 'Swiss' Design)
+- **Deployment & Security:** Google Cloud Run (Containerized & Secret Manager API)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ⚡️ Quick Start
+1. Clone the repository and navigate to the root directory.
+2. Install dependencies: `npm install`
+3. Add your key to `.env.local`: `GEMINI_API_KEY=your_key_here`
+4. Run the development server: `npm run dev`
+5. Open [http://localhost:3000](http://localhost:3000)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built for the Gemini API Developer Challenge.*
